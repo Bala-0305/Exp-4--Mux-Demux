@@ -37,7 +37,7 @@ endmodule
 ```
 
 
-## **Testbench Program
+## Testbench Program
 ```
 module tb4;
     reg  A, B, S, D;
@@ -150,6 +150,7 @@ The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL:
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ## Output
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-05 at 11 58 45 AM" src="https://github.com/user-attachments/assets/7c0161b7-4316-4a2e-a857-55c4ed9c1be1" />
 
 
 
